@@ -1,3 +1,4 @@
+process.env.TZ = 'Asia/Singapore';
 const Application = require('@waline/vercel');
 
 module.exports = Application({
